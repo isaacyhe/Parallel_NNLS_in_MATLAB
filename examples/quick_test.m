@@ -2,7 +2,7 @@
 % Uses a smaller problem and skips solvers that are too slow
 
 clear; clc;
-fprintf('NNLS Quick Test — All 30 Implementations\n');
+fprintf('NNLS Quick Test\n');
 fprintf('==========================================\n\n');
 
 % Add all source directories to path
