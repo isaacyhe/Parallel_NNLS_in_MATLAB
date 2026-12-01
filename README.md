@@ -173,7 +173,7 @@ with `L` estimated by power iteration. Asymptotic rate `(1 − μ/L)` per iterat
 | ADMM (500 iters, Cholesky) | — | converged (1.9×10⁻³) | converged |
 | Active set (CAS, FAST-NNLS) | — | converged (< 10⁻⁶) | converged |
 
-Active-set and ADMM families converge independently of κ because they solve linear systems directly rather than iterating gradient steps. Gradient-family methods (GP, CG) are bounded by κ and need orders of magnitude more iterations on ill-conditioned problems. All six families are implemented and benchmarked so the convergence behavior can be observed directly.
+Active-set and ADMM families converge independently of κ because they solve linear systems directly rather than iterating gradient steps. Gradient-family methods (GP, CG) are bounded by κ and need orders of magnitude more iterations on ill-conditioned problems. All these families are implemented and benchmarked so the convergence behavior can be observed directly.
 
 ## Sample Data
 
