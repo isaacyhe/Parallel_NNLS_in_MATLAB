@@ -6,7 +6,7 @@
 % License: MIT
 
 fprintf('====================================\n');
-fprintf('   Building NNLS Solvers (30 total)\n');
+fprintf('   Building NNLS Solvers\n');
 fprintf('====================================\n\n');
 
 % Store original directory

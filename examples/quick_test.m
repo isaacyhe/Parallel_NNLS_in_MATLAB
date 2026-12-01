@@ -1,4 +1,4 @@
-%% Quick Test — All 30 NNLS Solvers with timeout
+%% Quick Test — NNLS Solvers with timeout
 % Uses a smaller problem and skips solvers that are too slow
 
 clear; clc;

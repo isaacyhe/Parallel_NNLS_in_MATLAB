@@ -1,5 +1,5 @@
 %% Build All NNLS Solvers
-% Convenience wrapper — builds all 24 solvers (CPU + GPU).
+% Convenience wrapper — builds the OpenMP and CUDA MEX solvers.
 %
 % Usage:
 %   run('build.m')                                          % Auto-detect

@@ -1,4 +1,4 @@
-%% Quick Correctness Test — All 24 NNLS Solvers
+%% Quick Correctness Test — NNLS Solvers
 % Runs a 200x100 problem through every solver and reports PASS/FAIL.
 %
 % Usage:

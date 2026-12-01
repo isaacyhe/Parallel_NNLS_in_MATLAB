@@ -1,5 +1,5 @@
 #!/bin/bash
-# Run speed benchmark for all 24 NNLS solvers from the terminal.
+# Run the speed benchmark of the NNLS solvers from the terminal.
 #
 # Usage:
 #   ./benchmark.sh

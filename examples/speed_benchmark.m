@@ -1,5 +1,5 @@
 %% Speed Benchmark — Large Input
-% Tests all 30 NNLS solvers one-by-one on a large problem
+% Tests the NNLS solvers one-by-one on a large problem
 %
 % Usage:
 %   run('examples/speed_benchmark.m')

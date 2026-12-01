@@ -1,5 +1,5 @@
 #!/bin/bash
-# Run quick correctness test for all 24 NNLS solvers from the terminal.
+# Run the quick correctness test of the NNLS solvers from the terminal.
 #
 # Usage:
 #   ./test.sh

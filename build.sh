@@ -1,5 +1,5 @@
 #!/bin/bash
-# Build all 24 NNLS solvers from the terminal.
+# Build the NNLS MEX solvers from the terminal.
 #
 # Usage:
 #   ./build.sh                                    # auto-detect everything

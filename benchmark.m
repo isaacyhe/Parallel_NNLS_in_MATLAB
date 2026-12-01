@@ -1,4 +1,4 @@
-%% Speed Benchmark — All 24 NNLS Solvers
+%% Speed Benchmark — NNLS Solvers
 % Runs a 2000x1000 problem through every solver and prints a timing table.
 %
 % Usage:

@@ -1,4 +1,4 @@
-%% Basic Usage Example for All 30 NNLS Solvers
+%% Basic Usage Example for the NNLS Solvers
 % This script demonstrates and benchmarks all NNLS implementations
 %
 % Prerequisites:
@@ -9,7 +9,7 @@
 
 %% Setup
 clear; clc;
-fprintf('NNLS Solver Benchmark — All 30 Implementations\n');
+fprintf('NNLS Solver Benchmark\n');
 fprintf('================================================\n\n');
 
 % Add all source directories to path
@@ -40,7 +40,7 @@ fprintf('  Threads for OpenMP/MATLAB-MT: %d\n\n', num_threads);
 C_nn = abs(C);
 d_nn = C_nn * x_true + 0.01 * abs(randn(m, 1));
 
-%% Define all 30 solvers
+%% Define the solvers
 % Format: {name, function_handle, arg_style}
 %   arg_style: 'omp' = (C,d,threads), 'cuda' = (C,d), 'st' = (C,d), 'mt' = (C,d,threads)
 %   '_nn' suffix = uses non-negative C_nn, d_nn instead
