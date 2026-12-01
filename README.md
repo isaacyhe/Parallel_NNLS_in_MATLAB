@@ -3,7 +3,7 @@
 ![Parallel NNLS](assets/parallel_nnls.png)
 
 This repository contains MEX (MATLAB Executable) implementations of high-performance Non-Negative Least Squares (NNLS) solvers accelerated on multicore CPU (OpenMP) and GPU (CUDA).
-It accompanies a peer-reviewed conference paper and is mainly used for Magnetic Particle Imaging reconstruction in MATLAB.
+It accompanies a [peer-reviewed conference paper](https://doi.org/10.1109/MCSoC67473.2025.00100) (MCSoC'25) and is mainly used for Magnetic Particle Imaging reconstruction in MATLAB.
 
 ## Overview
 
