@@ -9,7 +9,8 @@
 % PSF_SIZE = one of: 21, 81, 111, 121, 131, 201
 %            Data is read from data/psf_<PSF_SIZE>/
 
-proj = '/home/matlab/Parallel_NNLS_for_MPI';
+proj = fileparts(mfilename('fullpath'));   % repository root: the folder of this file
+if isempty(proj), proj = pwd; end
 cd(proj);
 src_root = fullfile(proj, 'src');
 folders = dir(src_root);

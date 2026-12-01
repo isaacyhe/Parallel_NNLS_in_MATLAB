@@ -216,9 +216,12 @@ x = nnls_active_set_fp64_cuda(B, d);    % winner: ~2 s on V100, relErr ~7e-8
 ## Directory Structure
 
 ```
-Parallel_NNLS_for_MPI/
+Parallel_NNLS_in_MATLAB/
 ├── README.md                  # this file
 ├── LICENSE                    # MIT
+├── build.m, build.sh          # build all MEX solvers (from MATLAB / from a terminal)
+├── test.m, test.sh            # quick correctness test of every solver
+├── benchmark.m, benchmark.sh  # speed benchmark of every solver
 ├── bench_one.m                # benchmark: TARGET (1-30) x PSF_SIZE (21..201)
 ├── build/
 │   ├── build_all.m            # builds all 30 solvers
@@ -232,7 +235,8 @@ Parallel_NNLS_for_MPI/
 ├── data/
 │   ├── psf_21/ ... psf_201/   # per-size PSF data + generated System_Matrix
 │   └── generate_system_matrix.m
-└── examples/                  # quick_test.m, speed_benchmark.m, basic_usage.m
+├── examples/                  # quick_test.m, speed_benchmark.m, basic_usage.m
+└── dev/                       # development scripts, not needed for normal use (dev/README.md)
 ```
 
 ## Troubleshooting

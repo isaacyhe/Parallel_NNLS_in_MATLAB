@@ -2,7 +2,7 @@
 # Driver: runs each of the 18 new-alg variants in its own MATLAB process
 # with an OS-level timeout so a hang on one doesn't block the others.
 #
-# Usage: bash bench_131_driver.sh [TIMEOUT_SECONDS] [TARGETS...]
+# Usage: bash dev/bench_131_driver.sh [TIMEOUT_SECONDS] [TARGETS...]
 #   Default timeout: 300s
 #   Default targets: 1..18
 
@@ -24,7 +24,7 @@ for T in $TARGETS; do
     echo "=== [$(date +%H:%M:%S)] TARGET=$T  timeout=${TIMEOUT}s ==="
     rm -f /tmp/bench_131_result_$(printf '%02d' $T).txt
     timeout --kill-after=10 "$TIMEOUT" "$MATLAB" -nodisplay -nosplash -batch \
-        "TARGET=$T; run('bench_131_one.m')" > /tmp/bench_131_stdout_$(printf '%02d' $T).log 2>&1
+        "TARGET=$T; run('dev/bench_131_one.m')" > /tmp/bench_131_stdout_$(printf '%02d' $T).log 2>&1
     RC=$?
     R=/tmp/bench_131_result_$(printf '%02d' $T).txt
     if [ -f "$R" ]; then
