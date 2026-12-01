@@ -149,7 +149,7 @@ z ← max(0, x + u)                            # projection
 u ← u + (x − z)                              # dual update
 ```
 
-The x-update is reduced to two triangular solves after a one-time Cholesky factorization of `2 C'C + ρ·I`. Convergence is essentially independent of cond(C) — exactly the property that gradient methods lack on Tikhonov problems where `κ ≈ L/λ` can reach 10¹⁰. We use `ρ = 10` for FP64 and `ρ = 15` for the FP32 CUDA variant (cuSOLVER `Spotrf` is more sensitive to near-PD matrices than CPU LAPACK).
+The x-update is reduced to two triangular solves after a one-time Cholesky factorization of `2 C'C + ρ·I`. Convergence is essentially independent of `cond(C)` — exactly the property that gradient methods lack on Tikhonov problems where `κ ≈ L/λ` can reach 10¹⁰. We use `ρ = 10` for FP64 and `ρ = 15` for the FP32 CUDA variant (cuSOLVER `Spotrf` is more sensitive to near-PD matrices than CPU LAPACK).
 
 ### CG — Conjugate gradient on the normal equations (Hestenes-Stiefel 1952)
 
