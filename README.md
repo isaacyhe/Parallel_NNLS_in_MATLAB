@@ -294,6 +294,10 @@ If you use this code in your research, please cite:
 }
 ```
 
+## Acknowledgments
+
+This work was supported, in part, by JSPS KAKENHI with Grant JP22K11958 from Japan.
+
 ## License
 
 [MIT](LICENSE)
