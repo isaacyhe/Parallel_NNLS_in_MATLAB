@@ -5,9 +5,9 @@ It accompanies a peer-reviewed conference paper and is mainly used for Magnetic 
 
 ## Overview
 
-Solves **min ||Cx − d||² subject to x ≥ 0** with six distinct algorithms across MATLAB, OpenMP-C++, and CUDA — 30 implementations in total.
+Solves **min ||Cx − d||² subject to x ≥ 0** in parallel, with OpenMP on multicore CPUs and CUDA on GPUs. Plain MATLAB versions are included as baselines.
 
-The collection covers six algorithm families across three platforms:
+The solvers cover these algorithm families:
 
 | Family | Algorithm class | Convergence on PSF-class Tikhonov (κ ≈ 10¹⁰) |
 |---|---|---|
@@ -20,7 +20,7 @@ The collection covers six algorithm families across three platforms:
 
 All MEX solvers expose a MATLAB interface: `x = solver(C, d)` or `x = solver(C, d, num_threads)`.
 
-## All 30 Solvers
+## Solvers
 
 The solver collection is **device-grouped** (MATLAB → OMP → CUDA), with the family ordering inside each device group: lsqnonneg/CAS → FAST-NNLS → Classic GP → ADMM → CG.
 
@@ -79,7 +79,7 @@ MATLAB-only solvers (slots 01-10) need no compilation.
 run('build/build_all.m')
 ```
 
-This builds all 20 MEX targets (10 OpenMP + 10 CUDA). MATLAB-only solvers are listed but not compiled.
+This builds the OpenMP and CUDA MEX solvers. The MATLAB versions need no compilation.
 
 To rebuild only the CUDA targets:
 ```matlab
@@ -224,7 +224,7 @@ Parallel_NNLS_in_MATLAB/
 ├── benchmark.m, benchmark.sh  # speed benchmark of every solver
 ├── bench_one.m                # benchmark: TARGET (1-30) x PSF_SIZE (21..201)
 ├── build/
-│   ├── build_all.m            # builds all 30 solvers
+│   ├── build_all.m            # builds all MEX solvers
 │   └── rebuild_cuda.m         # CUDA-only rebuild
 ├── src/
 │   ├── 01-10  MATLAB solvers  (lsqnonneg, FAST, GP, ADMM, CG)
